@@ -63,7 +63,7 @@ fun ChartsScreen(navController: NavController) {
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color(0xFF0E0E13))
+            .background(Color(0xFF140F2A))
             .statusBarsPadding()
     ) {
         Row(
@@ -112,7 +112,7 @@ fun ChartsScreen(navController: NavController) {
                     modifier = Modifier.padding(top = 6.dp),
                 )
                 TextButton(onClick = { viewModel.load() }) {
-                    Text("Try again", color = Color(0xFF1DB954), fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                    Text("Try again", color = Color(0xFF7C5CFF), fontSize = 15.sp, fontWeight = FontWeight.Bold)
                 }
             }
             else -> LazyColumn(

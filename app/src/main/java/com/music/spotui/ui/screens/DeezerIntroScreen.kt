@@ -78,7 +78,7 @@ fun DeezerIntroScreen(navController: NavController) {
             Spacer(Modifier.height(8.dp))
             Text(
                 "Spoty G streams your music from Deezer. Skip this and playback falls back to YouTube instead — slower to load, and some tracks come back censored or as a different edit.",
-                color = Color(0xFFB3B3B3),
+                color = Color(0xFFC9C2E8),
                 fontSize = 14.sp,
                 textAlign = TextAlign.Center,
                 lineHeight = 20.sp,
@@ -105,7 +105,7 @@ fun DeezerIntroScreen(navController: NavController) {
             }
             Spacer(Modifier.height(10.dp))
             TextButton(onClick = goHome, modifier = Modifier.fillMaxWidth()) {
-                Text("Skip for now", color = Color(0xFFB3B3B3), fontSize = 14.sp)
+                Text("Skip for now", color = Color(0xFFC9C2E8), fontSize = 14.sp)
             }
             Text(
                 "You can connect Deezer any time from Settings.",

@@ -170,12 +170,12 @@ fun LibraryScreen(navController: NavController) {
                             }
                         }
                     },
-                ) { Text(if (creatingPlaylist) "Creating…" else "Create", color = Color(0xFF1DB954)) }
+                ) { Text(if (creatingPlaylist) "Creating…" else "Create", color = Color(0xFF7C5CFF)) }
             },
             dismissButton = {
                 TextButton(onClick = { showCreatePlaylist = false }) { Text("Cancel", color = Color.White) }
             },
-            containerColor = Color(0xFF1A1A1A),
+            containerColor = Color(0xFF17112B),
         )
     }
 
@@ -231,7 +231,7 @@ fun LibraryScreen(navController: NavController) {
                 modifier = Modifier
                     .size(34.dp)
                     .clip(CircleShape)
-                    .background(Color(0xFF3A3A3A))
+                    .background(Color(0xFF41316E))
                     .clickable { showAccount = true },
                 contentAlignment = Alignment.Center
             ) {
@@ -413,7 +413,7 @@ fun SumUpLibraryScreen(
         modifier = Modifier
             .fillMaxSize()
             .padding(padding)
-            .background(Color(0xFF0E0E13))
+            .background(Color(0xFF140F2A))
     ) {
         // Listening history & stats entry.
         item {
@@ -499,7 +499,7 @@ fun SumUpLibraryScreen(
                     Text(text = entry.name, color = Color.White, fontSize = 15.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text(text = entry.subtitle, color = Color.Gray, fontSize = 12.sp, fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     if (entry.spotifyId in pinnedIds) {
-                        Text(text = "PINNED", color = Color(0xFF1DB954), fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                        Text(text = "PINNED", color = Color(0xFF7C5CFF), fontSize = 9.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -560,7 +560,7 @@ private fun LibraryChip(label: String, selected: Boolean, onClick: () -> Unit) {
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(16.dp))
-            .background(if (selected) Color.White else Color(0xFF2A2A2A))
+            .background(if (selected) Color.White else Color(0xFF2A1F4D))
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,
@@ -601,7 +601,7 @@ fun LibraryGridScreen(
         modifier = Modifier
             .fillMaxSize()
             .padding(padding)
-            .background(Color(0xFF0E0E13)),
+            .background(Color(0xFF140F2A)),
         contentPadding = PaddingValues(16.dp, 10.dp, 16.dp, 130.dp),
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp),
@@ -677,7 +677,7 @@ fun LibraryGridScreen(
                 Text(text = entry.name, color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 Text(text = entry.subtitle, color = Color.Gray, fontSize = 11.sp, fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 if (entry.spotifyId in pinnedIds) {
-                    Text(text = "PINNED", color = Color(0xFF1DB954), fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                    Text(text = "PINNED", color = Color(0xFF7C5CFF), fontSize = 9.sp, fontWeight = FontWeight.Bold)
                 }
             }
         }
@@ -723,7 +723,7 @@ private fun LibrarySkeleton(padding: PaddingValues) {
         modifier = Modifier
             .fillMaxSize()
             .padding(padding)
-            .background(Color(0xFF0E0E13))
+            .background(Color(0xFF140F2A))
     ) {
         Spacer(modifier = Modifier.height(10.dp))
         repeat(8) {
@@ -733,11 +733,11 @@ private fun LibrarySkeleton(padding: PaddingValues) {
                     .fillMaxWidth()
                     .padding(20.dp, 6.dp)
             ) {
-                Box(modifier = Modifier.size(55.dp).clip(RoundedCornerShape(4.dp)).background(Color(0xFF1E1E1E)))
+                Box(modifier = Modifier.size(55.dp).clip(RoundedCornerShape(4.dp)).background(Color(0xFF1E1738)))
                 Column(modifier = Modifier.padding(start = 12.dp)) {
-                    Box(modifier = Modifier.height(14.dp).width(160.dp).clip(RoundedCornerShape(3.dp)).background(Color(0xFF1E1E1E)))
+                    Box(modifier = Modifier.height(14.dp).width(160.dp).clip(RoundedCornerShape(3.dp)).background(Color(0xFF1E1738)))
                     Spacer(modifier = Modifier.height(6.dp))
-                    Box(modifier = Modifier.height(11.dp).width(90.dp).clip(RoundedCornerShape(3.dp)).background(Color(0xFF1E1E1E)))
+                    Box(modifier = Modifier.height(11.dp).width(90.dp).clip(RoundedCornerShape(3.dp)).background(Color(0xFF1E1738)))
                 }
             }
         }
@@ -756,7 +756,7 @@ private fun AccountSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        containerColor = Color(0xFF1A1A1A),
+        containerColor = Color(0xFF17112B),
     ) {
         Column(modifier = Modifier.navigationBarsPadding()) {
             Row(
@@ -764,7 +764,7 @@ private fun AccountSheet(
                 modifier = Modifier.fillMaxWidth().padding(16.dp, 4.dp, 16.dp, 16.dp)
             ) {
                 Box(
-                    modifier = Modifier.size(56.dp).clip(CircleShape).background(Color(0xFF3A3A3A)),
+                    modifier = Modifier.size(56.dp).clip(CircleShape).background(Color(0xFF41316E)),
                     contentAlignment = Alignment.Center
                 ) {
                     if (account.imageUrl.isNotBlank()) AccountAvatar(account.imageUrl, 56.dp)
@@ -774,10 +774,10 @@ private fun AccountSheet(
                 Column {
                     Text(account.name.ifBlank { "Spotify user" }, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     if (account.email.isNotBlank()) Text(account.email, color = Color.Gray, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    if (account.plan.isNotBlank()) Text("Spotify ${account.plan}", color = Color(0xFF1DB954), fontSize = 12.sp, fontWeight = FontWeight.Medium)
+                    if (account.plan.isNotBlank()) Text("Spotify ${account.plan}", color = Color(0xFF7C5CFF), fontSize = 12.sp, fontWeight = FontWeight.Medium)
                 }
             }
-            HorizontalDivider(color = Color(0xFF2A2A2A))
+            HorizontalDivider(color = Color(0xFF2A1F4D))
 
             AccountRow("Account") {
                 onDismiss()
@@ -787,7 +787,7 @@ private fun AccountSheet(
                 onDismiss()
                 navController.navigate(Routes.History.route)
             }
-            HorizontalDivider(color = Color(0xFF2A2A2A))
+            HorizontalDivider(color = Color(0xFF2A1F4D))
             AccountRow("Log out", tint = Color(0xFFE57373)) {
                 SpotifySession.setSpDc(context, "")
                 Api.HomeCache.clear()

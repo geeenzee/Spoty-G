@@ -269,7 +269,7 @@ private fun ProfileMenuSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        containerColor = Color(0xFF1A1A1A),
+        containerColor = Color(0xFF17112B),
     ) {
         Column(modifier = Modifier.navigationBarsPadding()) {
             Row(
@@ -297,7 +297,7 @@ private fun ProfileMenuSheet(
                     Text("Spotify account", color = Color.Gray, fontSize = 13.sp)
                 }
             }
-            HorizontalDivider(color = Color(0xFF2A2A2A))
+            HorizontalDivider(color = Color(0xFF2A1F4D))
 
             ProfileMenuRow("View profile") {
                 onDismiss()
@@ -334,7 +334,7 @@ private fun ProfileMenuSheet(
                 }
                 runCatching { context.startActivity(android.content.Intent.createChooser(send, "Invite friends")) }
             }
-            HorizontalDivider(color = Color(0xFF2A2A2A))
+            HorizontalDivider(color = Color(0xFF2A1F4D))
             ProfileMenuRow("Log out", tint = Color(0xFFE57373)) {
                 com.music.spotui.data.api.SpotifySession.setSpDc(context, "")
                 com.music.spotui.data.api.Api.HomeCache.clear()
@@ -367,11 +367,11 @@ private fun HomePill(label: String, selected: Boolean = false, onClick: () -> Un
         contentAlignment = Alignment.Center,
         modifier = Modifier
             .clip(RoundedCornerShape(50))
-            .background(if (selected) Color(0xFF1ED760) else Color(0xFF2A2A2A))
+            .background(if (selected) com.music.spotui.ui.theme.AuroraGradient else androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(Color(0xFF2A1F4D), Color(0xFF2A1F4D))))
             .clickable(onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 7.dp),
     ) {
-        Text(text = label, color = if (selected) Color.Black else Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        Text(text = label, color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }
 }
 
@@ -395,7 +395,7 @@ private fun UpdateButton() {
         contentAlignment = Alignment.CenterStart,
         modifier = Modifier
             .clip(RoundedCornerShape(50))
-            .background(if (found != null) Color(0xFF1ED760) else Color(0xFF2A2A2A))
+            .background(if (found != null) Color(0xFF9D7BFF) else Color(0xFF2A1F4D))
             .clickable {
                 if (found != null) openRelease(found.url) else scope.launch {
                     val fresh = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
@@ -525,7 +525,7 @@ private fun HomeFeedCard(item: HomeItem, onClick: () -> Unit) {
         )
         Text(
             text = subtitle,
-            color = Color(0xFFB3B3B3),
+            color = Color(0xFFC9C2E8),
             fontSize = 11.sp,
             maxLines = 2,
             textAlign = if (isArtist) TextAlign.Center else TextAlign.Start,

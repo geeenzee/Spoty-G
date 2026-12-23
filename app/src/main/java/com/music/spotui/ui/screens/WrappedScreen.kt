@@ -944,7 +944,7 @@ private fun StoryBackdrop(backdrop: Backdrop, photo: String?) {
                 }
             }
             Backdrop.SWIRL, Backdrop.CAPSULE -> Canvas(blur) {
-                val colors = listOf(Color(0xFFFF3B3B), Color(0xFF2BFF88), Color(0xFF7FF4FF), Color(0xFF6A5BFF))
+                val colors = listOf(Color(0xFFFF3B3B), Color(0xFF22D3EE), Color(0xFF7FF4FF), Color(0xFF6A5BFF))
                 for ((corner, angle0) in listOf(Offset(0.1f, 0.1f) to 0f, Offset(0.95f, 0.92f) to 140f)) {
                     val pivot = Offset(size.width * corner.x, size.height * corner.y)
                     rotate(angle0 + t * 360f, pivot) {
@@ -957,7 +957,7 @@ private fun StoryBackdrop(backdrop: Backdrop, photo: String?) {
                 if (backdrop == Backdrop.CAPSULE) {
                     val w = size.width * 0.7f; val h = size.height * 0.62f
                     drawRoundRect(
-                        Brush.verticalGradient(listOf(Color(0xFFFF3B3B), Color(0xFF2BFF88))),
+                        Brush.verticalGradient(listOf(Color(0xFFFF3B3B), Color(0xFF22D3EE))),
                         Offset((size.width - w) / 2, (size.height - h) / 2), Size(w, h), CornerRadius(w / 2), style = Stroke(size.width * 0.05f),
                     )
                 }
@@ -1024,7 +1024,7 @@ private fun PulsingLogo(modifier: Modifier) {
         modifier.size(110.dp).graphicsLayer { scaleX = t; scaleY = t }.clip(CircleShape)
             .background(Brush.linearGradient(listOf(Color(0xFFFFC43D), Color(0xFF7FD34E), Color(0xFF6A5BFF)))),
         contentAlignment = Alignment.Center,
-    ) { Icon(painterResource(R.drawable.logo), null, tint = Color(0xFF1A1A1A), modifier = Modifier.size(64.dp)) }
+    ) { Icon(painterResource(R.drawable.logo), null, tint = Color(0xFF17112B), modifier = Modifier.size(64.dp)) }
 }
 
 /** "January 1 12:00 AM" racing to the moment of the year's first play. */
@@ -1383,7 +1383,7 @@ private fun BoxScope.SummaryCard(s: WrappedStats) {
         Spacer(Modifier.height(14.dp))
         Column(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp))
-                .background(Brush.linearGradient(listOf(Color(0xFFFF3B6B), Color(0xFF2BFF88), Color(0xFF7FF4FF), Color(0xFF6A5BFF))))
+                .background(Brush.linearGradient(listOf(Color(0xFFFF3B6B), Color(0xFF22D3EE), Color(0xFF7FF4FF), Color(0xFF6A5BFF))))
                 .padding(3.dp).clip(RoundedCornerShape(6.dp)).background(Color(0xFF161616)).padding(18.dp),
         ) {
             // Round photo of the #1 artist; the #1 song's album cover when the
@@ -1444,7 +1444,7 @@ private fun GlowHeart(modifier: Modifier) {
             cubicTo(w * 1.0f, h * 0.18f, w * 0.95f, h * 0.6f, w / 2, h * 0.88f)
             close()
         }
-        drawPath(heart, Brush.sweepGradient(listOf(Color(0xFFFF4D8D), Color(0xFF7FF4FF), Color(0xFF2BFF88), Color(0xFFFFC43D), Color(0xFFFF4D8D)), Offset(w / 2, h / 2)))
+        drawPath(heart, Brush.sweepGradient(listOf(Color(0xFFFF4D8D), Color(0xFF7FF4FF), Color(0xFF22D3EE), Color(0xFFFFC43D), Color(0xFFFF4D8D)), Offset(w / 2, h / 2)))
         drawPath(heart, Brush.radialGradient(listOf(Color.White.copy(alpha = 0.55f), Color.Transparent), Offset(w * 0.35f, h * 0.3f), w * 0.35f))
     }
 }
@@ -1536,7 +1536,7 @@ fun WrappedHomeSection(navController: NavController, year: Int = wrappedYear()) 
             }
             Spacer(Modifier.width(14.dp))
             Column {
-                Text("Explore more", color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 14.sp)
+                Text("Explore more", color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 14.sp)
                 Text("Your $year Wrapped", color = Color.White, fontFamily = SpotifyMix, fontWeight = FontWeight.Bold, fontSize = 24.sp)
             }
         }
@@ -1579,7 +1579,7 @@ private fun HubCard(backdrop: Backdrop, caption: String, onClick: () -> Unit, ar
             art()
         }
         Spacer(Modifier.height(8.dp))
-        Text(caption, color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 14.sp, lineHeight = 18.sp, maxLines = 2)
+        Text(caption, color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 14.sp, lineHeight = 18.sp, maxLines = 2)
     }
 }
 
@@ -1587,7 +1587,7 @@ private fun HubCard(backdrop: Backdrop, caption: String, onClick: () -> Unit, ar
 private fun HubSection(title: String, onSeeAll: () -> Unit) {
     Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 28.dp, bottom = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(title, color = Color.White, fontFamily = SpotifyMix, fontWeight = FontWeight.Bold, fontSize = 22.sp, modifier = Modifier.weight(1f))
-        Text("Show all", color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontWeight = FontWeight.Bold, fontSize = 13.sp, modifier = Modifier.clickable(onClick = onSeeAll))
+        Text("Show all", color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontWeight = FontWeight.Bold, fontSize = 13.sp, modifier = Modifier.clickable(onClick = onSeeAll))
     }
 }
 
@@ -1595,7 +1595,7 @@ private fun HubSection(title: String, onSeeAll: () -> Unit) {
 @Composable
 private fun SongRow(i: Int, t: SpotifyTrack, onClick: () -> Unit) {
     Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text("${i + 1}", color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 15.sp, modifier = Modifier.width(30.dp))
+        Text("${i + 1}", color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 15.sp, modifier = Modifier.width(30.dp))
         GlideImage(
             model = t.album?.images?.lastOrNull()?.url, contentDescription = null, contentScale = ContentScale.Crop,
             failure = placeholder(R.drawable.placeholder), modifier = Modifier.size(50.dp),
@@ -1603,7 +1603,7 @@ private fun SongRow(i: Int, t: SpotifyTrack, onClick: () -> Unit) {
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
             Text(t.name, color = Color.White, fontFamily = SpotifyMix, fontSize = 16.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(t.artists.joinToString { it.name }, color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(t.artists.joinToString { it.name }, color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
     }
 }
@@ -1655,7 +1655,7 @@ fun WrappedListScreen(navController: NavController, kind: String) {
                                 .padding(horizontal = 16.dp, vertical = 6.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Text("${i + 1}", color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 15.sp, modifier = Modifier.width(30.dp))
+                            Text("${i + 1}", color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 15.sp, modifier = Modifier.width(30.dp))
                             GlideImage(
                                 model = a.images.lastOrNull()?.url ?: a.images.firstOrNull()?.url, contentDescription = null, contentScale = ContentScale.Crop,
                                 failure = placeholder(R.drawable.placeholder), modifier = Modifier.size(54.dp).clip(CircleShape),
@@ -1668,7 +1668,7 @@ fun WrappedListScreen(navController: NavController, kind: String) {
                 else -> {
                     item {
                         Text("Your Feed", color = Color.White, fontFamily = SpotifyMix, fontWeight = FontWeight.Bold, fontSize = 28.sp, modifier = Modifier.padding(horizontal = 16.dp))
-                        Text("Highlights from your ${s.year}.", color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 15.sp, modifier = Modifier.padding(start = 16.dp, bottom = 12.dp))
+                        Text("Highlights from your ${s.year}.", color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 15.sp, modifier = Modifier.padding(start = 16.dp, bottom = 12.dp))
                     }
                     item {
                         FeedCard(Backdrop.SWIRL) {
@@ -1754,7 +1754,7 @@ private fun ListHeader(backdrop: Backdrop, title: String, subtitle: String, art:
         }
         Spacer(Modifier.height(16.dp))
         Text(title, color = Color.White, fontFamily = SpotifyMix, fontWeight = FontWeight.Bold, fontSize = 24.sp, modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp))
-        Text(subtitle, color = Color(0xFFB3B3B3), fontFamily = SpotifyMix, fontSize = 14.sp, modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp))
+        Text(subtitle, color = Color(0xFFC9C2E8), fontFamily = SpotifyMix, fontSize = 14.sp, modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp))
     }
 }
 
@@ -1762,7 +1762,7 @@ private fun ListHeader(backdrop: Backdrop, title: String, subtitle: String, art:
 private fun PlayRow(onPlay: () -> Unit) {
     Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.End) {
         Box(
-            Modifier.size(56.dp).clip(CircleShape).background(Color(0xFF1ED760)).clickable(onClick = onPlay),
+            Modifier.size(56.dp).clip(CircleShape).background(Color(0xFF9D7BFF)).clickable(onClick = onPlay),
             contentAlignment = Alignment.Center,
         ) { Icon(Icons.Default.PlayArrow, "Play", tint = Color.Black, modifier = Modifier.size(32.dp)) }
     }

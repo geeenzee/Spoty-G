@@ -221,7 +221,7 @@ fun SettingsScreen(navController: NavController) {
                 },
                 modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
                 singleLine = true,
-                label = { Text("Translate lyrics to", color = Color(0xFFB3B3B3)) },
+                label = { Text("Translate lyrics to", color = Color(0xFFC9C2E8)) },
                 placeholder = { Text("Search languages", color = Color(0xFF72728A)) },
                 colors = OutlinedTextFieldDefaults.colors(
                     focusedTextColor = Color.White,
@@ -230,7 +230,7 @@ fun SettingsScreen(navController: NavController) {
                     focusedBorderColor = AppPalette,
                     unfocusedBorderColor = Color(0xFF3A3A46),
                     focusedLabelColor = AppPalette,
-                    unfocusedLabelColor = Color(0xFFB3B3B3),
+                    unfocusedLabelColor = Color(0xFFC9C2E8),
                     focusedContainerColor = AppBackground,
                     unfocusedContainerColor = AppBackground,
                 ),
@@ -240,7 +240,7 @@ fun SettingsScreen(navController: NavController) {
                     modifier = Modifier
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(8.dp))
-                        .background(Color(0xFF1A1A20))
+                        .background(Color(0xFF1B1436))
                         .clickable {
                             selectedLanguage = code
                             setLyricTranslateLang(context, code)
@@ -259,7 +259,7 @@ fun SettingsScreen(navController: NavController) {
                 } else {
                     "Selected: ${translateLanguages.firstOrNull { it.first == selectedLanguage }?.second ?: selectedLanguage} ($selectedLanguage)"
                 },
-                color = Color(0xFFB3B3B3),
+                color = Color(0xFFC9C2E8),
                 fontSize = 12.sp,
                 modifier = Modifier.padding(start = 4.dp, top = 4.dp),
             )
@@ -286,14 +286,14 @@ fun SettingsScreen(navController: NavController) {
                 Text("Crossfade", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                 Text(
                     if (crossfadeMs <= 0f) "Off" else "${(crossfadeMs / 1000f).let { String.format("%.0f", it) }}s",
-                    color = if (crossfadeMs <= 0f) Color(0xFFB3B3B3) else AppPalette,
+                    color = if (crossfadeMs <= 0f) Color(0xFFC9C2E8) else AppPalette,
                     fontSize = 14.sp,
                     fontWeight = FontWeight.SemiBold,
                 )
             }
             Text(
                 "Blend the end of a song into the start of the next",
-                color = Color(0xFFB3B3B3),
+                color = Color(0xFFC9C2E8),
                 fontSize = 13.sp,
             )
             Slider(
@@ -305,7 +305,7 @@ fun SettingsScreen(navController: NavController) {
                 colors = SliderDefaults.colors(
                     thumbColor = AppPalette,
                     activeTrackColor = AppPalette,
-                    inactiveTrackColor = Color(0xFF333333),
+                    inactiveTrackColor = Color(0xFF382A63),
                 ),
             )
             // Only meaningful while crossfade is on, so it is hidden when off.
@@ -449,7 +449,7 @@ fun SettingsScreen(navController: NavController) {
             }
             Text(
                 losslessNote,
-                color = Color(0xFFB3B3B3),
+                color = Color(0xFFC9C2E8),
                 fontSize = 12.sp,
                 modifier = Modifier.padding(start = 4.dp, top = 6.dp),
             )
@@ -482,7 +482,7 @@ fun SettingsScreen(navController: NavController) {
                 }
                 Text(
                     text = slskStatus,
-                    color = Color(0xFFB3B3B3),
+                    color = Color(0xFFC9C2E8),
                     fontSize = 12.sp,
                     modifier = Modifier.padding(start = 4.dp, top = 2.dp, bottom = 6.dp),
                 )
@@ -561,13 +561,13 @@ private fun SourceSettingRow(
         modifier = Modifier.fillMaxWidth()
             .clip(RoundedCornerShape(10.dp))
             .clickable(onClick = onClick)
-            .background(if (selected) Color(0xFF1A1A20) else Color.Transparent)
+            .background(if (selected) Color(0xFF1B1436) else Color.Transparent)
             .padding(horizontal = 12.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f)) {
             Text(title, color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-            Text(subtitle, color = Color(0xFFB3B3B3), fontSize = 12.sp)
+            Text(subtitle, color = Color(0xFFC9C2E8), fontSize = 12.sp)
         }
         if (selected) {
             Icon(Icons.Filled.Check, contentDescription = "Selected", tint = AppPalette, modifier = Modifier.size(20.dp))
@@ -601,7 +601,7 @@ private fun SettingsSwitchRow(
     ) {
         Column(Modifier.weight(1f)) {
             Text(title, color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-            Text(subtitle, color = Color(0xFFB3B3B3), fontSize = 12.sp)
+            Text(subtitle, color = Color(0xFFC9C2E8), fontSize = 12.sp)
         }
         Switch(
             checked = checked,
@@ -609,8 +609,8 @@ private fun SettingsSwitchRow(
             colors = SwitchDefaults.colors(
                 checkedThumbColor = Color.White,
                 checkedTrackColor = AppPalette,
-                uncheckedThumbColor = Color(0xFFB3B3B3),
-                uncheckedTrackColor = Color(0xFF333333),
+                uncheckedThumbColor = Color(0xFFC9C2E8),
+                uncheckedTrackColor = Color(0xFF382A63),
             ),
         )
     }
@@ -631,7 +631,7 @@ private fun SettingsActionRow(
             .padding(vertical = 10.dp),
     ) {
         Text(title, color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-        Text(subtitle, color = Color(0xFFB3B3B3), fontSize = 12.sp)
+        Text(subtitle, color = Color(0xFFC9C2E8), fontSize = 12.sp)
     }
 }
 
@@ -640,7 +640,7 @@ private fun SettingsActionRow(
 private fun SettingsInfoText(text: String) {
     Text(
         text = text,
-        color = Color(0xFFB3B3B3),
+        color = Color(0xFFC9C2E8),
         fontSize = 13.sp,
         modifier = Modifier.padding(vertical = 8.dp),
     )
@@ -662,13 +662,13 @@ private fun QualityPicker(
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(10.dp))
                     .clickable { onSelect(q) }
-                    .background(if (isSel) Color(0xFF1A1A20) else Color.Transparent)
+                    .background(if (isSel) Color(0xFF1B1436) else Color.Transparent)
                     .padding(horizontal = 12.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column(Modifier.weight(1f)) {
                     Text(q.label, color = Color.White, fontSize = 15.sp)
-                    Text(q.detail, color = Color(0xFFB3B3B3), fontSize = 12.sp)
+                    Text(q.detail, color = Color(0xFFC9C2E8), fontSize = 12.sp)
                 }
                 if (isSel) {
                     Icon(

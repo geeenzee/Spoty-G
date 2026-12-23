@@ -19,17 +19,38 @@ import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80,
+    primary = AuroraAccent,
+    onPrimary = Color.White,
+    primaryContainer = AuroraSurfaceHigh,
+    onPrimaryContainer = AuroraOnSurface,
+    secondary = AuroraCyan,
+    onSecondary = AuroraDeep,
+    secondaryContainer = Color(0xFF173A5E),
+    onSecondaryContainer = AuroraOnSurface,
+    tertiary = AuroraLavender,
     background = AppBackground,
+    onBackground = AuroraOnSurface,
+    surface = AuroraSurface,
+    onSurface = AuroraOnSurface,
+    surfaceVariant = AuroraSurfaceHigh,
+    onSurfaceVariant = AuroraMuted,
+    outline = Color(0xFF4A3A7A),
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40 ,
-    background = AppBackground,
+    primary = AuroraViolet,
+    onPrimary = Color.White,
+    primaryContainer = Color(0xFFE7DEFF),
+    onPrimaryContainer = Color(0xFF2A165E),
+    secondary = AuroraBlue,
+    tertiary = Color(0xFF0E7490),
+    background = Color(0xFFECE7FF),
+    onBackground = Color(0xFF1B1233),
+    surface = Color(0xFFF4F0FF),
+    onSurface = Color(0xFF1B1233),
+    surfaceVariant = Color(0xFFE2D9FF),
+    onSurfaceVariant = Color(0xFF4A3A7A),
+    outline = Color(0xFF9D8BD6),
     /* Other default colors to override
 
     surface = Color(0xFFFFFBFE),
@@ -45,7 +66,7 @@ private val LightColorScheme = lightColorScheme(
 fun SpotuiTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {

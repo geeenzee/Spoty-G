@@ -109,7 +109,7 @@ fun HistoryScreen(navController: NavController) {
                     if (history.isNotEmpty()) {
                         Text(
                             "Clear all",
-                            color = Color(0xFFB3B3B3),
+                            color = Color(0xFFC9C2E8),
                             fontSize = 13.sp,
                             fontWeight = FontWeight.SemiBold,
                             modifier = Modifier.clickable(
@@ -146,7 +146,7 @@ fun HistoryScreen(navController: NavController) {
                             topArtists.forEachIndexed { i, e ->
                                 Text(
                                     "${i + 1}. ${e.key} — ${e.value} plays",
-                                    color = Color(0xFFB3B3B3), fontSize = 13.sp,
+                                    color = Color(0xFFC9C2E8), fontSize = 13.sp,
                                     modifier = Modifier.padding(top = 3.dp),
                                 )
                             }
@@ -157,7 +157,7 @@ fun HistoryScreen(navController: NavController) {
                             topTracks.forEachIndexed { i, e ->
                                 Text(
                                     "${i + 1}. ${e.key} — ${e.value} plays",
-                                    color = Color(0xFFB3B3B3), fontSize = 13.sp, maxLines = 1,
+                                    color = Color(0xFFC9C2E8), fontSize = 13.sp, maxLines = 1,
                                     overflow = TextOverflow.Ellipsis,
                                     modifier = Modifier.padding(top = 3.dp),
                                 )
@@ -220,7 +220,7 @@ private fun HistoryRow(entry: HistoryEntry, onRemove: () -> Unit) {
         Icon(
             imageVector = Icons.Default.Close,
             contentDescription = "Remove",
-            tint = Color(0xFFB3B3B3),
+            tint = Color(0xFFC9C2E8),
             modifier = Modifier
                 .size(18.dp)
                 .clickable(

@@ -3,7 +3,10 @@ package com.music.spotui
 import android.annotation.SuppressLint
 import android.os.Build
 import androidx.annotation.RequiresApi
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.ui.graphics.Color
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
@@ -45,8 +48,9 @@ fun App() {
         }
     }
 
-    Box {
+    Box(modifier = Modifier.fillMaxSize().background(com.music.spotui.ui.theme.AuroraBackground)) {
         Scaffold(
+            containerColor = Color.Transparent,
             modifier = Modifier,
             bottomBar = {
                 MainBottomNavigation(navController = navController, bottomBarState = bottomBarState, bottomBarPlayerState)

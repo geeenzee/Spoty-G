@@ -197,7 +197,7 @@ fun SumUpSearchScreen(
                         )
                         Text(
                             "Clear",
-                            color = Color(0xFFB3B3B3),
+                            color = Color(0xFFC9C2E8),
                             fontSize = 13.sp,
                             fontWeight = FontWeight.SemiBold,
                             modifier = Modifier.clickable(
@@ -411,7 +411,7 @@ private fun SearchFilterChips(selected: String, onSelect: (String) -> Unit) {
             Box(
                 modifier = Modifier
                     .clip(RoundedCornerShape(50))
-                    .background(if (selected == label) Color.White else Color(0xFF2A2A2A))
+                    .background(if (selected == label) Color.White else Color(0xFF2A1F4D))
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
                         indication = null,
@@ -454,7 +454,7 @@ private fun TopResultCard(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(8.dp))
-                    .background(Color(0xFF1E1E1E))
+                    .background(Color(0xFF1E1738))
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
                         indication = null,
@@ -477,7 +477,7 @@ private fun TopResultCard(
                     modifier = Modifier
                         .size(48.dp)
                         .clip(CircleShape)
-                        .background(Color(0xFF1ED760))
+                        .background(Color(0xFF9D7BFF))
                         .clickable(
                             interactionSource = remember { MutableInteractionSource() },
                             indication = null,
@@ -498,7 +498,7 @@ private fun TopResultCard(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(8.dp))
-                    .background(Color(0xFF1E1E1E))
+                    .background(Color(0xFF1E1738))
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
                         indication = null,
@@ -582,7 +582,7 @@ fun RecentItemRow(
         }
         Icon(
             imageVector = Icons.Default.Close,
-            tint = Color(0xFFB3B3B3),
+            tint = Color(0xFFC9C2E8),
             modifier = Modifier
                 .size(20.dp)
                 .clickable(

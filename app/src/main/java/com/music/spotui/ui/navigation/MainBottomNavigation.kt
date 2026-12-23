@@ -66,7 +66,7 @@ fun MainBottomNavigation(navController: NavHostController, bottomBarState: Mutab
                         Brush.verticalGradient(
                             colors = listOf(
                                 Color.Transparent,
-                                Color.Black
+                                Color(0xFF160F30)
                             ),
                             startY = 0f
                         )
@@ -112,10 +112,10 @@ fun MainBottomNavigation(navController: NavHostController, bottomBarState: Mutab
                                 },
                                 label = {
                                     if (currentRoute == item.route) {
-                                        Text(color = Color.White, text = item.label, fontSize = 10.sp, maxLines = 1)
+                                        Text(color = Color(0xFFD9CCFF), text = item.label, fontSize = 10.sp, maxLines = 1)
                                     } else {
                                         Text(
-                                            color = Color.Gray,
+                                            color = Color(0xFF9D8BD6),
                                             text = item.label,
                                             fontSize = 10.sp,
                                             maxLines = 1
@@ -135,8 +135,8 @@ fun MainBottomNavigation(navController: NavHostController, bottomBarState: Mutab
                                 interactionSource = NoRippleInteractionSource(),
                                 colors = NavigationBarItemDefaults.colors(
                                     selectedIconColor = Color.White,
-                                    unselectedIconColor = Color.Gray,
-                                    indicatorColor = Color.Transparent
+                                    unselectedIconColor = Color(0xFF9D8BD6),
+                                    indicatorColor = Color(0xFF3B2A73)
                                 )
                             )
 

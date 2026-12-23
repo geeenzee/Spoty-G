@@ -61,7 +61,7 @@ fun PremiumScreen(navController: NavController) {
         )
         Text(
             "Spoty G is free — there is no Premium plan, no subscription and no payment. Everything below is already yours.",
-            color = Color(0xFFB3B3B3),
+            color = Color(0xFFC9C2E8),
             fontSize = 15.sp,
             lineHeight = 21.sp,
             modifier = Modifier.padding(horizontal = 20.dp),
@@ -87,13 +87,13 @@ fun PremiumScreen(navController: NavController) {
                 Icon(
                     imageVector = Icons.Default.Check,
                     contentDescription = null,
-                    tint = Color(0xFF1ED760),
+                    tint = Color(0xFF9D7BFF),
                     modifier = Modifier.size(22.dp),
                 )
                 Spacer(Modifier.width(12.dp))
                 Column {
                     Text(title, color = Color.White, fontSize = 15.sp, fontWeight = FontWeight.Bold)
-                    Text(subtitle, color = Color(0xFFB3B3B3), fontSize = 13.sp, lineHeight = 18.sp)
+                    Text(subtitle, color = Color(0xFFC9C2E8), fontSize = 13.sp, lineHeight = 18.sp)
                 }
             }
         }
@@ -146,7 +146,7 @@ private fun PremiumButton(label: String, filled: Boolean = true, onClick: () -> 
             .fillMaxWidth()
             .padding(horizontal = 20.dp, vertical = 6.dp)
             .clip(RoundedCornerShape(50))
-            .background(if (filled) Color(0xFF1ED760) else Color(0xFF2A2A2A))
+            .background(if (filled) Color(0xFF9D7BFF) else Color(0xFF2A1F4D))
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,

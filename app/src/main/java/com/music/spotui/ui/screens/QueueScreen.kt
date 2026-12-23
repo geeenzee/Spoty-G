@@ -88,7 +88,7 @@ fun QueueScreen(navController: NavController) {
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color(0xFF121212))
+            .background(Color(0xFF120E24))
             .statusBarsPadding()
     ) {
         Row(
@@ -138,7 +138,7 @@ fun QueueScreen(navController: NavController) {
                 dismissButton = {
                     TextButton(onClick = { showClearConfirm = false }) { Text("Cancel", color = Color.White) }
                 },
-                containerColor = Color(0xFF1A1A1A),
+                containerColor = Color(0xFF17112B),
             )
         }
 
@@ -248,7 +248,7 @@ private fun QueueRow(
         modifier = Modifier
             .fillMaxWidth()
             .graphicsLayer { translationY = dragOffsetY }
-            .background(Color(if (isDragging) 0xFF1E1E24 else 0xFF121212))
+            .background(Color(if (isDragging) 0xFF1E1E24 else 0xFF120E24))
             .then(
                 if (onClick != null) Modifier.clickable(
                     interactionSource = interactionSource,
@@ -289,7 +289,7 @@ private fun QueueRow(
             Icon(
                 imageVector = Icons.Default.Menu,
                 contentDescription = "Reorder",
-                tint = Color(0xFFB3B3B3),
+                tint = Color(0xFFC9C2E8),
                 modifier = Modifier
                     .size(28.dp)
                     .pointerInput(song.id) {

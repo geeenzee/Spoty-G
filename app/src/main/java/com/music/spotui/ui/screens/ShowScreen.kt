@@ -117,7 +117,7 @@ fun ShowScreen(navController: NavController, showId: String, showName: String = 
                     overflow = TextOverflow.Ellipsis,
                 )
                 show?.publisher?.takeIf { it.isNotBlank() }?.let {
-                    Text(it, color = Color(0xFFB3B3B3), fontSize = 13.sp)
+                    Text(it, color = Color(0xFFC9C2E8), fontSize = 13.sp)
                 }
             }
         }
@@ -154,13 +154,13 @@ fun ShowScreen(navController: NavController, showId: String, showName: String = 
                 Column(modifier = Modifier.padding(start = 12.dp).weight(1f)) {
                     Text(
                         ep.title,
-                        color = if (ep.id == vm.currentSongId.value) Color(0xFF1ED760) else Color.White,
+                        color = if (ep.id == vm.currentSongId.value) Color(0xFF9D7BFF) else Color.White,
                         fontSize = 15.sp,
                         fontWeight = FontWeight.SemiBold,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis,
                     )
-                    Text(ep.singer, color = Color(0xFFB3B3B3), fontSize = 12.sp, maxLines = 1)
+                    Text(ep.singer, color = Color(0xFFC9C2E8), fontSize = 12.sp, maxLines = 1)
                 }
             }
         }

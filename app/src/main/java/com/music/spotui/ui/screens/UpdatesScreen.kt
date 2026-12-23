@@ -78,7 +78,7 @@ fun UpdatesScreen(navController: NavController) {
         }
         Text(
             "New releases",
-            color = Color(0xFFB3B3B3),
+            color = Color(0xFFC9C2E8),
             fontSize = 14.sp,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
         )
@@ -127,7 +127,7 @@ fun UpdatesScreen(navController: NavController) {
                                     Text(
                                         listOf(album.artists, album.type.ifBlank { null }, album.time.ifBlank { null })
                                             .filterNotNull().filter { it.isNotBlank() }.joinToString(" • "),
-                                        color = Color(0xFFB3B3B3),
+                                        color = Color(0xFFC9C2E8),
                                         fontSize = 13.sp,
                                         maxLines = 1,
                                         overflow = TextOverflow.Ellipsis,

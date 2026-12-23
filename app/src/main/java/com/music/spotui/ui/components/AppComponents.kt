@@ -208,7 +208,7 @@ fun MiniPlayer(navController: NavHostController) {
                 if (isLiked) {
                     Icon(
                         imageVector = Icons.Default.CheckCircle,
-                        tint = Color(0xFF1ED760),
+                        tint = Color(0xFF9D7BFF),
                         modifier = Modifier
                             .size(22.dp)
                             .clickable(

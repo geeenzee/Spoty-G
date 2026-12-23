@@ -63,7 +63,7 @@ import com.music.spotui.data.preferences.removeLikedSongId
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-private val SpotifyGreen = Color(0xFF1ED760)
+private val SpotifyGreen = Color(0xFF9D7BFF)
 
 /**
  * Spotify's "Saved in" sheet: Liked Songs plus every user playlist, each row
@@ -103,7 +103,7 @@ fun SavedInSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        containerColor = Color(0xFF1A1A1A),
+        containerColor = Color(0xFF17112B),
     ) {
         Column(modifier = Modifier.navigationBarsPadding().imePadding()) {
             Row(
@@ -135,8 +135,8 @@ fun SavedInSheet(
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
                     keyboardActions = KeyboardActions(onDone = { createNow() }),
                     colors = TextFieldDefaults.colors(
-                        focusedContainerColor = Color(0xFF2A2A2A),
-                        unfocusedContainerColor = Color(0xFF2A2A2A),
+                        focusedContainerColor = Color(0xFF2A1F4D),
+                        unfocusedContainerColor = Color(0xFF2A1F4D),
                         focusedTextColor = Color.White,
                         unfocusedTextColor = Color.White,
                         cursorColor = SpotifyGreen,
@@ -274,7 +274,7 @@ private fun SavedInRow(
         if (saved) {
             Icon(Icons.Default.CheckCircle, contentDescription = "Saved", tint = SpotifyGreen, modifier = Modifier.size(26.dp))
         } else {
-            Icon(Icons.Default.Add, contentDescription = "Add", tint = Color(0xFFB3B3B3), modifier = Modifier.size(26.dp))
+            Icon(Icons.Default.Add, contentDescription = "Add", tint = Color(0xFFC9C2E8), modifier = Modifier.size(26.dp))
         }
     }
 }

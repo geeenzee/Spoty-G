@@ -46,7 +46,7 @@ fun MusicSourceScreen(navController: NavController) {
             Spacer(Modifier.height(10.dp))
             Text(
                 "Spotify keeps your library and recommendations. Choose where Spoty G streams the audio.",
-                color = Color(0xFFB3B3B3), fontSize = 14.sp, textAlign = TextAlign.Center,
+                color = Color(0xFFC9C2E8), fontSize = 14.sp, textAlign = TextAlign.Center,
             )
             Spacer(Modifier.height(32.dp))
 
@@ -91,7 +91,7 @@ private fun SourceCard(title: String, subtitle: String, color: Color, onClick: (
         ) { Text("♫", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.Bold) }
         Column(Modifier.weight(1f).padding(start = 14.dp)) {
             Text(title, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
-            Text(subtitle, color = Color(0xFFB3B3B3), fontSize = 12.sp, lineHeight = 17.sp)
+            Text(subtitle, color = Color(0xFFC9C2E8), fontSize = 12.sp, lineHeight = 17.sp)
         }
         Icon(Icons.Filled.KeyboardArrowRight, contentDescription = null, tint = color)
     }

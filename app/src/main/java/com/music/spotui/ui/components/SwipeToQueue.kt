@@ -56,7 +56,7 @@ fun SwipeToQueue(song: SongsModel, content: @Composable () -> Unit) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.Start,
-                modifier = Modifier.fillMaxHeight().width(revealed).background(Color(0xFF1ED760))
+                modifier = Modifier.fillMaxHeight().width(revealed).background(Color(0xFF9D7BFF))
                     .padding(start = 20.dp).clipToBounds(),
             ) {
                 Icon(Icons.AutoMirrored.Filled.List, contentDescription = "Add to queue", tint = Color.Black, modifier = Modifier.size(24.dp))

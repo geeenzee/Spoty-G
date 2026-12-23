@@ -74,7 +74,7 @@ import com.music.spotui.ui.theme.AppBackground
 import com.music.spotui.ui.theme.AppPalette
 import com.music.spotui.ui.viewmodel.ArtistViewModel
 
-private val SpotifyGreen = Color(0xFF1ED760)
+private val SpotifyGreen = Color(0xFF9D7BFF)
 
 private fun grouped(n: Long): String =
     "%,d".format(n)
@@ -723,7 +723,7 @@ private fun ReleaseFilterChip(label: String, selected: Boolean, onClick: () -> U
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(20.dp))
-            .background(if (selected) Color.White else Color(0xFF2A2A2A))
+            .background(if (selected) Color.White else Color(0xFF2A1F4D))
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,

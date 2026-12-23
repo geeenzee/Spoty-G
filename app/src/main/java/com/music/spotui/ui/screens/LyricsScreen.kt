@@ -153,7 +153,7 @@ fun LyricsScreen(
             .fillMaxSize()
             // Solid base first — the gradient's translucent middle stop let the
             // player screen bleed through, making the lyrics page look transparent.
-            .background(Color(0xFF121212))
+            .background(Color(0xFF120E24))
             .background(
                 Brush.verticalGradient(
                     colors = listOf(accentColor, accentColor.copy(alpha = 0.55f), Color.Black),
@@ -457,7 +457,7 @@ private fun TranslateButton(
                 modifier = Modifier
                     .size(28.dp)
                     .background(
-                        color = if (active) Color(0xFF1DB954) else Color.Transparent,
+                        color = if (active) Color(0xFF7C5CFF) else Color.Transparent,
                         shape = RoundedCornerShape(4.dp),
                     ),
                 contentAlignment = Alignment.Center,

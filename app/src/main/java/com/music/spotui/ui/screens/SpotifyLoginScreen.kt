@@ -77,7 +77,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 private const val USER_AGENT_DESKTOP =
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
-private const val SPOTIFY_GREEN = 0xFF1ED760
+private const val SPOTIFY_GREEN = 0xFF9D7BFF
 
 /**
  * Spotify-style native login. The user types their email + password into a
@@ -382,7 +382,7 @@ private fun LoginForm(
                             id = if (showPassword) R.drawable.visibility else R.drawable.visibility_off
                         ),
                         contentDescription = "Toggle password",
-                        tint = Color(0xFFB3B3B3),
+                        tint = Color(0xFFC9C2E8),
                     )
                 }
             },
@@ -395,7 +395,7 @@ private fun LoginForm(
             Spacer(Modifier.height(14.dp))
             Text(
                 statusMessage,
-                color = if (hasError) Color(0xFFFF5252) else Color(0xFFB3B3B3),
+                color = if (hasError) Color(0xFFFF5252) else Color(0xFFC9C2E8),
                 fontSize = 13.sp,
                 textAlign = TextAlign.Center,
             )
@@ -428,7 +428,7 @@ private fun LoginForm(
         TextButton(onClick = onUseWeb, enabled = !isProcessing) {
             Text(
                 "Trouble logging in? Use the Spotify web page",
-                color = Color(0xFFB3B3B3),
+                color = Color(0xFFC9C2E8),
                 fontSize = 13.sp,
                 textAlign = TextAlign.Center,
             )
@@ -455,8 +455,8 @@ private fun spotifyFieldColors() = OutlinedTextFieldDefaults.colors(
     cursorColor = Color.White,
     focusedBorderColor = Color.White,
     unfocusedBorderColor = Color(0xFF727272),
-    focusedContainerColor = Color(0xFF121212),
-    unfocusedContainerColor = Color(0xFF121212),
+    focusedContainerColor = Color(0xFF120E24),
+    unfocusedContainerColor = Color(0xFF120E24),
 )
 
 /**

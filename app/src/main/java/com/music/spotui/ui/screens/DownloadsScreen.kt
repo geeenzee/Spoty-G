@@ -196,7 +196,7 @@ fun DownloadsScreen(navController: NavController) {
                             fontWeight = FontWeight.SemiBold,
                             modifier = Modifier
                                 .clip(RoundedCornerShape(50))
-                                .background(Color(0xFF1A1A20))
+                                .background(Color(0xFF1B1436))
                                 .clickable {
                                     CoroutineScope(Dispatchers.IO).launch {
                                         val (n, dest) = com.music.spotui.data.preferences.exportDownloads(context)
@@ -219,7 +219,7 @@ fun DownloadsScreen(navController: NavController) {
                             fontWeight = FontWeight.SemiBold,
                             modifier = Modifier
                                 .clip(RoundedCornerShape(50))
-                                .background(Color(0xFF1A1A20))
+                                .background(Color(0xFF1B1436))
                                 .clickable {
                                     val n = com.music.spotui.data.preferences.clearAllDownloads(context)
                                     songs = getDownloadedSongs(context)
@@ -266,7 +266,7 @@ fun DownloadsScreen(navController: NavController) {
                                     .height(4.dp)
                                     .clip(RoundedCornerShape(2.dp)),
                                 color = accent,
-                                trackColor = Color(0xFF333333),
+                                trackColor = Color(0xFF382A63),
                             )
                         }
                         Text(

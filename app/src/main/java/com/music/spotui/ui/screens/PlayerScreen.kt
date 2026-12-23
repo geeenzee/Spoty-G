@@ -452,7 +452,7 @@ fun PlayerScreen(navController: NavController) {
                         .clip(RoundedCornerShape(8.dp))
                         .border(
                             1.dp,
-                            if (tryingAlternate) Color(0xFF555555) else Color(0xFF3A3A3A),
+                            if (tryingAlternate) Color(0xFF555555) else Color(0xFF41316E),
                             RoundedCornerShape(8.dp),
                         )
                         .clickable(
@@ -657,7 +657,7 @@ fun PlayerTopBar(
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 text = "PLAYING FROM",
-                color = Color(0xFFB3B3B3),
+                color = Color(0xFFC9C2E8),
                 fontSize = 9.sp,
                 fontWeight = FontWeight.Medium,
             )
@@ -771,7 +771,7 @@ fun PlayerInfo(
                     // colours made a downloaded or local FLAC show up red.
                     val lossless = source.startsWith("Lossless") || listOf("FLAC", "WAV", "ALAC", "AIFF", "APE")
                         .any { quality.uppercase().contains(it) }
-                    val badgeColor = if (lossless || source == "Spotify") Color(0xFF1ED760) else Color(0xFF9C9C9C)
+                    val badgeColor = if (lossless || source == "Spotify") Color(0xFF9D7BFF) else Color(0xFF9C9C9C)
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
                         modifier = Modifier.padding(top = 3.dp),
@@ -1154,7 +1154,7 @@ private fun PlayerControlChip(label: String, selected: Boolean, onClick: () -> U
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(16.dp))
-            .background(if (selected) Color(0xFF1DB954) else Color(0xFF2A2A2A))
+            .background(if (selected) Color(0xFF7C5CFF) else Color(0xFF2A1F4D))
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,
@@ -1225,13 +1225,13 @@ fun PlayerConnectRow(
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
                 painter = painterResource(id = R.drawable.ic_devices),
-                tint = Color(0xFF1ED760),
+                tint = Color(0xFF9D7BFF),
                 modifier = Modifier.size(18.dp),
                 contentDescription = "Device",
             )
             Text(
                 text = routeName,
-                color = Color(0xFF1ED760),
+                color = Color(0xFF9D7BFF),
                 fontSize = 12.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
@@ -1335,7 +1335,7 @@ fun PlayerOptionsSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        containerColor = Color(0xFF1A1A1A),
+        containerColor = Color(0xFF17112B),
         dragHandle = null
     ) {
         Column(
@@ -1395,7 +1395,7 @@ fun PlayerOptionsSheet(
                         Text(singer, color = Color.Gray, fontSize = 13.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                     }
                 }
-                androidx.compose.material3.HorizontalDivider(color = Color(0xFF2A2A2A))
+                androidx.compose.material3.HorizontalDivider(color = Color(0xFF2A1F4D))
 
                 PlayerMenuRow(
                     icon = Icons.Default.Share,
@@ -1508,7 +1508,7 @@ fun PlayerOptionsSheet(
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(16.dp)
                 )
-                androidx.compose.material3.HorizontalDivider(color = Color(0xFF2A2A2A))
+                androidx.compose.material3.HorizontalDivider(color = Color(0xFF2A1F4D))
                 val options = listOf(
                     "Off" to 0L,
                     "5 minutes" to 5L,
@@ -1568,7 +1568,7 @@ fun AlternativeStreamEditor(
                 currentAlternative.isLocal -> "Current: local file ${currentAlternative.label.ifBlank { currentAlternative.value }}"
                 else -> "Current alternative stream"
             },
-            color = if (currentAlternative == null) Color(0xFFB3B3B3) else Color(AppPalette.toArgb()),
+            color = if (currentAlternative == null) Color(0xFFC9C2E8) else Color(AppPalette.toArgb()),
             fontSize = 13.sp,
             maxLines = 2,
         )
@@ -1579,7 +1579,7 @@ fun AlternativeStreamEditor(
             enabled = enabled,
             singleLine = true,
             textStyle = androidx.compose.ui.text.TextStyle(color = Color.White, fontSize = 14.sp),
-            label = { Text("YouTube link or video ID", color = Color(0xFFB3B3B3)) },
+            label = { Text("YouTube link or video ID", color = Color(0xFFC9C2E8)) },
             modifier = Modifier.fillMaxWidth(),
         )
         Row(

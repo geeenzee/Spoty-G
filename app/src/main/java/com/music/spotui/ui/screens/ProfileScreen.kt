@@ -122,7 +122,7 @@ fun ProfileScreen(navController: NavController) {
             }
             Spacer(Modifier.height(12.dp))
             Text(name, color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text("Spotify account", color = Color(0xFFB3B3B3), fontSize = 14.sp)
+            Text("Spotify account", color = Color(0xFFC9C2E8), fontSize = 14.sp)
         }
 
         Spacer(Modifier.height(24.dp))
@@ -139,7 +139,7 @@ fun ProfileScreen(navController: NavController) {
             topArtists.forEachIndexed { i, e ->
                 Text(
                     "${i + 1}. ${e.key} — ${e.value} plays",
-                    color = Color(0xFFB3B3B3),
+                    color = Color(0xFFC9C2E8),
                     fontSize = 14.sp,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -159,7 +159,7 @@ fun ProfileScreen(navController: NavController) {
 private fun ProfileStat(value: String, label: String, modifier: Modifier) {
     Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = modifier) {
         Text(value, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
-        Text(label, color = Color(0xFFB3B3B3), fontSize = 12.sp)
+        Text(label, color = Color(0xFFC9C2E8), fontSize = 12.sp)
     }
 }
 

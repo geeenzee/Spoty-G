@@ -97,7 +97,7 @@ fun CreateScreen(navController: NavController) {
         )
         Text(
             "Make something new — a playlist, or jump to your year in music and your files.",
-            color = Color(0xFFB3B3B3),
+            color = Color(0xFFC9C2E8),
             fontSize = 15.sp,
             lineHeight = 21.sp,
             modifier = Modifier.padding(horizontal = 20.dp),
@@ -122,9 +122,9 @@ fun CreateScreen(navController: NavController) {
                 unfocusedTextColor = Color.White,
                 focusedContainerColor = Color.Transparent,
                 unfocusedContainerColor = Color.Transparent,
-                focusedLabelColor = Color(0xFFB3B3B3),
-                unfocusedLabelColor = Color(0xFFB3B3B3),
-                focusedIndicatorColor = Color(0xFF1ED760),
+                focusedLabelColor = Color(0xFFC9C2E8),
+                unfocusedLabelColor = Color(0xFFC9C2E8),
+                focusedIndicatorColor = Color(0xFF9D7BFF),
                 unfocusedIndicatorColor = Color(0xFF555555),
                 cursorColor = Color.White,
             ),
@@ -143,7 +143,7 @@ fun CreateScreen(navController: NavController) {
                 .fillMaxWidth()
                 .padding(horizontal = 20.dp)
                 .clip(RoundedCornerShape(50))
-                .background(if (playlistName.isBlank() || creating) Color(0xFF2A2A2A) else Color(0xFF1ED760))
+                .background(if (playlistName.isBlank() || creating) Color(0xFF2A1F4D) else Color(0xFF9D7BFF))
                 .clickable(
                     interactionSource = remember { MutableInteractionSource() },
                     indication = null,
@@ -213,12 +213,12 @@ private fun CreateShortcutRow(
             modifier = Modifier
                 .size(44.dp)
                 .clip(RoundedCornerShape(8.dp))
-                .background(Color(0xFF2A2A2A)),
+                .background(Color(0xFF2A1F4D)),
         ) { icon() }
         Spacer(Modifier.width(14.dp))
         Column {
             Text(title, color = Color.White, fontSize = 15.sp, fontWeight = FontWeight.Bold)
-            Text(subtitle, color = Color(0xFFB3B3B3), fontSize = 13.sp)
+            Text(subtitle, color = Color(0xFFC9C2E8), fontSize = 13.sp)
         }
     }
 }
